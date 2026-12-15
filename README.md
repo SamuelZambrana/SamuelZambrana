@@ -1,6 +1,6 @@
-# 👨‍💻 Samuel Zambrana | Full Stack Web & Blockchain Developer
+# 👨‍💻 Samuel Zambrana |Senior Full Stack & Blockchain Solutions Engineer | FinTech, Web3 (Solana, EVM, Hyperledger) & Agentic AI | TypeScript, Rust, Go, Node.js, DevOps
 
-¡Hola! Soy un apasionado desarrollador de **Web y Blockchain**, con experiencia en tecnologías modernas y un enfoque en la innovación. Trabajo en proyectos que combinan **descentralización, seguridad y escalabilidad**.
+¡Hola! Soy un apasionado desarrollador de **Web | AI| Blockchain**, con experiencia en tecnologías modernas y un enfoque en la innovación. Trabajo en proyectos que combinan **descentralización, seguridad y escalabilidad**.
 
 ## 🚀 Tecnologías y herramientas
 Aquí están las tecnologías con las que trabajo:
